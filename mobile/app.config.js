@@ -93,7 +93,8 @@ module.exports = {
           android: { newArchEnabled: false },
           ios: { newArchEnabled: false }
         }
-      ]
+      ],
+      "./plugins/withOptionalHardwareFeatures"
     ],
     extra: {
       eas: {
